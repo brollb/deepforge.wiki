@@ -43,6 +43,3 @@ print("Python bindings for Caffe are working")
 ```
 
 TODO: Finish me!
-
-# Common Errors
-+ "no such file or directory, scandir './node_modules'
