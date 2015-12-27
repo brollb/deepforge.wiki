@@ -42,4 +42,16 @@ import caffe
 print("Python bindings for Caffe are working")
 ```
 
-TODO: Finish me!
+Once Caffe is set up on the slave machine, clone the DeepForge project, install the DeepForge dependencies:
+
+```
+git clone https://github.com/brollb/deepforge
+cd deepforge
+npm install
+```
+
+and start the worker
+
+```
+npm run worker
+```
