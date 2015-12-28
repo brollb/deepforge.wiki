@@ -55,3 +55,9 @@ and start the worker
 ```
 npm run worker
 ```
+
+Note: If you are running the worker on a different machine, put the address of the DeepForge server as an argument to the command. For example:
+
+```
+npm run worker http://myaddress.com:1234
+```
