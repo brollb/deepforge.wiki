@@ -17,7 +17,7 @@ If you are planning on running MongoDB remotely, set the environment variable "M
 MONGO_URI="mongodb://pathToMyMongo.com:27017/myCollection" npm start
 ```
 
-## DeepForge
+## DeepForge Server
 First, clone the repository:
 
 ```
