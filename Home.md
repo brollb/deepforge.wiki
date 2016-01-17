@@ -1,1 +1,1 @@
-Welcome to the cnn-creator wiki!
+Welcome to the DeepForge wiki!
