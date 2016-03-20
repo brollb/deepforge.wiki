@@ -8,4 +8,4 @@ Pull Requests are welcome and appreciated. However, there are some guidelines if
     + tabs are 4 spaces
     + strings are single quoted
     + (using jshint should take care of the rest)
-+ If adding a custom visualizer, decorator, plugin, etc, use the [webgme-setup-tool](https://github.com/webgme/webgme-setup-tool)
++ If adding a custom visualizer, decorator, plugin, etc, use the [webgme-cli](https://github.com/webgme/webgme-cli)
